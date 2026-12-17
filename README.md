@@ -21,7 +21,7 @@ including occupational and environmental health.
 | [Environmental drivers of gregarine parasitism in *Aedes triseriatus*](https://github.com/Ingeborg-Adomako/gregarine-mosquito-glmm) | Mixed-effects negative binomial regression with residual diagnostics (code included) | R |
 | [Asthma, poverty and depression in U.S. adults, NHANES 2021–2023](https://github.com/Ingeborg-Adomako/asthma-depression-nhanes) | Survey-weighted logistic regression with interaction | R |
 | [Influenza mortality by age, sex and census region, 2018–2024](https://github.com/Ingeborg-Adomako/influenza-mortality-regression) | Hierarchical multiple linear regression | SPSS |
-| [Food insecurity and glycemic status, U.S. adults 20–64](https://github.com/Ingeborg-Adomako/ADA-Final-Project/tree/main) | Multinomial logistic regression | R |
+| [Food insecurity and glycemic status, U.S. adults 20–64](https://github.com/Ingeborg-Adomako/food-insecurity-glycemic-status/tree/main) | Multinomial logistic regression | R |
 
 ## Surveillance
 
@@ -35,4 +35,4 @@ including occupational and environmental health.
 · Youth HIV testing program with a comparative interrupted time series evaluation 
 · School-based HPV vaccination in Ghana 
 · legacy lead in St. Louis: A Policy Brief
-· Missouri school vaccine : A policy White Paper
+· Missouri school vaccine: A policy White Paper
